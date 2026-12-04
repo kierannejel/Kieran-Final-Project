@@ -1,0 +1,564 @@
+
+/* =====================================
+   QUICKBITE - ONLINE FOOD ORDERING
+   MAIN CSS STYLESHEET
+===================================== */
+
+
+/* 1. GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fffaf0;
+    color: #333;
+    line-height: 1.6;
+}
+
+section {
+    padding: 70px 8%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #173d2b;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+
+/* 2. NAVIGATION BAR */
+
+header {
+    background-color: #173d2b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ffb52e;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffb52e;
+}
+
+.cart-button {
+    background-color: #ffb52e;
+    color: #173d2b;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cart-button:hover {
+    background-color: white;
+    transform: translateY(-2px);
+}
+
+
+/* 3. HOME / HERO SECTION */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(15, 40, 25, 0.75),
+        rgba(15, 40, 25, 0.75)),
+        url("https://images.unsplash.com/photo-1550547660-d9450f859349?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #ffb52e;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #f2f2f2;
+}
+
+.primary-button {
+    display: inline-block;
+    background-color: #ffb52e;
+    color: #173d2b;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background-color: #f09a00;
+    transform: translateY(-3px);
+}
+
+
+/* 4. FOOD MENU SECTION */
+
+.menu-section {
+    background-color: #fffaf0;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.category-button {
+    background-color: white;
+    color: #173d2b;
+    border: 1px solid #173d2b;
+    padding: 10px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.category-button:hover,
+.category-button.active {
+    background-color: #173d2b;
+    color: white;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.food-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+.food-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    color: #173d2b;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.food-info p {
+    color: #777;
+    font-size: 14px;
+    min-height: 45px;
+    margin-bottom: 12px;
+}
+
+.food-info h4 {
+    color: #e58c00;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.add-to-cart {
+    width: 100%;
+    padding: 12px;
+    background-color: #173d2b;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #ffb52e;
+    color: #173d2b;
+}
+
+
+/* 5. SHOPPING CART SECTION */
+
+.cart-section {
+    background-color: #f2f5ef;
+}
+
+.cart-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th {
+    background-color: #173d2b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-total {
+    text-align: right;
+    margin-top: 25px;
+}
+
+.cart-total h3 {
+    color: #173d2b;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.cart-total .primary-button {
+    margin-top: 5px;
+}
+
+
+/* 6. CHECKOUT SECTION */
+
+.checkout-section {
+    background-color: #fffaf0;
+}
+
+#checkout-form {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #173d2b;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #173d2b;
+    box-shadow: 0 0 5px rgba(23, 61, 43, 0.2);
+}
+
+.form-group textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+#checkout-form .primary-button {
+    width: 100%;
+}
+
+
+/* 7. ORDER CONFIRMATION */
+
+.confirmation-section {
+    background-color: #f2f5ef;
+    text-align: center;
+}
+
+#confirmation-details {
+    max-width: 650px;
+    margin: 20px auto 0;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+
+/* 8. ORDER HISTORY */
+
+.orders-section {
+    background-color: #fffaf0;
+}
+
+.order-controls {
+    max-width: 800px;
+    margin: 25px auto;
+    display: flex;
+    gap: 15px;
+}
+
+.order-controls input,
+.order-controls select {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.order-controls input {
+    flex: 1;
+}
+
+.order-controls select {
+    min-width: 160px;
+}
+
+.orders-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.order-card {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border-left: 5px solid #ffb52e;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.order-card h3 {
+    color: #173d2b;
+    margin-bottom: 10px;
+}
+
+
+/* 9. ABOUT SECTION */
+
+.about-section {
+    background-color: #173d2b;
+    color: white;
+    text-align: center;
+}
+
+.about-section h2,
+.about-section h3 {
+    color: #ffb52e;
+    margin-bottom: 18px;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+    color: #f0f0f0;
+}
+
+
+/* 10. FOOTER */
+
+footer {
+    background-color: #102a1d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    color: #ffb52e;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #ddd;
+}
+
+
+/* 11. RESPONSIVE DESIGN - TABLET */
+
+@media screen and (max-width: 992px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+}
+
+
+/* 12. RESPONSIVE DESIGN - MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    section {
+        padding: 50px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 450px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card img {
+        height: 230px;
+    }
+
+    .cart-container {
+        padding: 15px;
+    }
+
+    .cart-total {
+        text-align: center;
+    }
+
+    #checkout-form {
+        padding: 22px;
+    }
+
+    .order-controls {
+        flex-direction: column;
+    }
+
+    .order-controls select {
+        width: 100%;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+}
